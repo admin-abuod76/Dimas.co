@@ -1,0 +1,2 @@
+# Dimas.co
+Shiking id 
